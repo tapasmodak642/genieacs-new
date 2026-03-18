@@ -73,4 +73,4 @@ https://t.me/alijayaNetAcs
 SILAHKAN YANG INGIN BERBAGI UANG KOPI <br>
 https://paypal.me/warnetalijayaID
 
-![Image](https://github.com/user-attachments/assets/724e5ac2-626e-4f2d-bd1f-1265b70b544f)
+![Image](https://velocitybroadband.in/wp-content/uploads/2022/07/velocity-logo.png)
