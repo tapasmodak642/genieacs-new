@@ -14,7 +14,7 @@ apt install git curl -y
 git clone https://github.com/tapasmodak642/genieacs-new.git
 ```
 ```
-cd genieacs
+cd genieacs-new
 ```
 ```
 chmod +x install.sh && chmod +x darkmode.sh
